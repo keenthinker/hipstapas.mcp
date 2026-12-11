@@ -1,0 +1,9 @@
+{
+  "servers": {
+    "hipstapas": {
+      "type": "stdio",
+      "command": "node",
+      "args": ["/home/your-user-name/path-to/hipstapas.mcp/bin/index.js"]
+    }
+  }
+}

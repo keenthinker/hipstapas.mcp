@@ -1,0 +1,30 @@
+{
+  "name": "hipstapas.mcp",
+  "version": "0.0.1",
+  "description": "MCP server for hipstapas.core - generate secure passwords, UUIDs, EFF passphrases, and random numbers locally.",
+  "type": "module",
+  "bin": {
+    "hipstapas-mcp": "./bin/index.js"
+  },
+  "files": [
+    "bin"
+  ],
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "password",
+    "uuid",
+    "passphrase",
+    "hipstapas",
+    "eff",
+    "random",
+    "secure"
+  ],
+  "author": "keenthinker",
+  "license": "MIT",
+  "dependencies": {
+    "@modelcontextprotocol/server": "^2.4.0",
+    "hipstapas.core": "^2.0.1",
+    "zod": "^4.6.7"
+  }
+}
