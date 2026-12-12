@@ -1,8 +1,10 @@
 # hipstapas.mcp
 
+![GitHub release (latest SemVer)](https://img.shields.io/github/v/release/keenthinker/hipstapas.mcp?sort=semver)
+[![npm version](https://img.shields.io/npm/v/hipstapas.mcp)](https://www.npmjs.com/package/hipstapas.mcp)
 ![License: MIT](https://img.shields.io/badge/license-MIT-blue)
 
-## `********` as a service
+## Hipster `********` as a service
 
 Generate passwords, UUIDs, EFF passphrases, and random numbers from your AI assistant or editor.
 
@@ -12,7 +14,9 @@ The Model Context Protocol (MCP) companion to [hipstapas.dev](https://hipstapas.
 
 ## Quick Start
 
-You'll need Node.js, npm, and a client that supports local MCP servers. From your local checkout, run `npm ci`. In the configuration below, replace the example path with the absolute path to your checkout's `bin/index.js`.
+You'll need Node.js 22 or newer, npm (which includes `npx`), and a client that supports local MCP servers.
+
+Your MCP client uses `npx` to run the [hipstapas.mcp npm package](https://www.npmjs.com/package/hipstapas.mcp) and fetches it if needed. No global installation or checkout is required. The package name is `hipstapas.mcp`; the executable is `hipstapas-mcp`.
 
 ### VS Code
 
@@ -23,8 +27,8 @@ Add this to your workspace's `.vscode/mcp.json`:
     "servers": {
         "hipstapas": {
             "type": "stdio",
-            "command": "node",
-            "args": ["/absolute/path/to/hipstapas.mcp/bin/index.js"]
+            "command": "npx",
+            "args": ["--yes", "--package=hipstapas.mcp", "hipstapas-mcp"]
         }
     }
 }
@@ -38,8 +42,8 @@ In Claude Desktop, use **Settings > Developer > Edit Config**. For a Cursor proj
 {
     "mcpServers": {
         "hipstapas": {
-            "command": "node",
-            "args": ["/absolute/path/to/hipstapas.mcp/bin/index.js"]
+            "command": "npx",
+            "args": ["--yes", "--package=hipstapas.mcp", "hipstapas-mcp"]
         }
     }
 }
@@ -62,19 +66,17 @@ Local generation doesn't keep the returned value out of your client's chat histo
 
 ## Development
 
-With dependencies installed, run MCP Inspector from the checkout:
+From a local checkout, install dependencies and run MCP Inspector:
 
 ```sh
+npm ci
 npx @modelcontextprotocol/inspector node ./bin/index.js
 ```
+
+To connect your MCP client to the checkout instead of the npm package, set `command` to `node` and `args` to an array containing the absolute path to your checkout's `bin/index.js`.
 
 ## Related Projects
 
 - [hipstapas.dev](https://hipstapas.dev): Web app and hosted REST API. See the [source](https://github.com/keenthinker/hipstapas) or [API documentation](https://hipstapas.dev/docs).
 - [hipstapas.core](https://github.com/keenthinker/hipstapas.core): The Node.js library that powers both the hosted service and this MCP server.
 - [hipstapas.cli](https://github.com/keenthinker/hipstapas.cli): The Hipstapas terminal companion.
-
-## License
-
-MIT
-
