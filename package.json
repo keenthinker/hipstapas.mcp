@@ -1,13 +1,17 @@
 {
   "name": "hipstapas.mcp",
-  "version": "0.0.1",
+  "version": "0.2.0",
   "description": "MCP server for hipstapas.core - generate secure passwords, UUIDs, EFF passphrases, and random numbers locally.",
   "type": "module",
   "bin": {
     "hipstapas-mcp": "./bin/index.js"
   },
+  "exports": {
+    ".": "./src/server.js"
+  },
   "files": [
-    "bin"
+    "bin",
+    "src"
   ],
   "keywords": [
     "mcp",
@@ -20,8 +24,16 @@
     "random",
     "secure"
   ],
-  "author": "keenthinker",
+  "author": "keenthinker.com",
   "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/keenthinker/hipstapas.mcp.git"
+  },
+  "bugs": {
+    "url": "https://github.com/keenthinker/hipstapas.mcp/issues"
+  },
+  "homepage": "https://github.com/keenthinker/hipstapas.mcp#readme",
   "dependencies": {
     "@modelcontextprotocol/server": "^2.4.0",
     "hipstapas.core": "^2.0.1",
