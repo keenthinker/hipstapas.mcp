@@ -133,7 +133,7 @@ export function registerHipstapasTools(server) {
 export function createHipstapasServer() {
   const server = new McpServer({
     name: "hipstapas-mcp",
-    version: "0.2.0",
+    version: "0.3.0",
   });
 
   registerHipstapasTools(server);

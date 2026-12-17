@@ -1,6 +1,6 @@
 {
   "name": "hipstapas.mcp",
-  "version": "0.2.0",
+  "version": "0.3.0",
   "description": "MCP server for hipstapas.core - generate secure passwords, UUIDs, EFF passphrases, and random numbers locally.",
   "mcpName": "io.github.keenthinker/hipstapas",
   "type": "module",
